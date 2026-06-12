@@ -1,0 +1,11 @@
+app:
+  name: shop-web
+  port: 8080
+  log_level: info
+database:
+  host: db.internal
+  port: 5432
+  user: shop
+  password: s3cr3t-pg-pass
+cache:
+  redis_url: redis://cache.internal:6379

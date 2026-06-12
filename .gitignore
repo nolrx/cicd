@@ -1,0 +1,24 @@
+# Go
+/server/bin/
+/server/cicd-api
+*.test
+*.out
+
+# Runtime data (DB + created dirs). Fixtures source is re-created by seed.
+/data/cicd.db
+/data/cicd.db-*
+/data/runtime/
+
+# Node / Vite
+/web/node_modules/
+/web/dist/
+npm-debug.log*
+
+# Embedded SPA (copied in at build time)
+/server/internal/webembed/dist/
+
+# Editor / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
